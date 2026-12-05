@@ -26,10 +26,10 @@ Read these guides on the [GitHub wiki](https://github.com/thirschel/JellyBox/wik
 
 ## Publishing to the wiki
 
-After merging documentation changes to `master`, clone the wiki beside your repository and publish from the repository root:
+After merging documentation changes to `master`, clone the wiki beside your repository and publish from the repository root. Use an SSH key with write access to JellyBox:
 
 ```powershell
-git clone https://github.com/thirschel/JellyBox.wiki.git ..\JellyBox.wiki
+git clone git@github.com:thirschel/JellyBox.wiki.git ..\JellyBox.wiki
 npm run docs:wiki -- ..\JellyBox.wiki
 git -C ..\JellyBox.wiki add --all
 git -C ..\JellyBox.wiki commit -m "Sync documentation from docs"
